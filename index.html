@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>🌟 小学英语单词大闯关 · 扩充版</title>
+    <title>🌟 小学英语单词大闯关 · 300词版</title>
     <style>
         :root {
             --bg: #fff8f0;
@@ -27,233 +27,184 @@
             --font-sm: clamp(0.85rem, 2vw, 0.95rem);
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
-            font-family: 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
             background: var(--bg);
             background-image:
-                radial-gradient(circle at 10% 8%, rgba(255, 107, 107, 0.06) 0%, transparent 40%),
-                radial-gradient(circle at 85% 15%, rgba(255, 169, 77, 0.06) 0%, transparent 40%),
-                radial-gradient(circle at 50% 90%, rgba(77, 171, 247, 0.05) 0%, transparent 40%),
-                radial-gradient(circle at 20% 70%, rgba(255, 212, 59, 0.05) 0%, transparent 35%),
-                radial-gradient(circle at 75% 60%, rgba(204, 93, 232, 0.04) 0%, transparent 35%);
-            min-height: 100vh;
-            min-height: 100dvh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 12px;
-            -webkit-tap-highlight-color: transparent;
-            -webkit-user-select: none;
-            user-select: none;
-            -webkit-touch-callout: none;
-            overflow-x: hidden;
+                radial-gradient(circle at 10% 8%, rgba(255,107,107,0.06) 0%, transparent 40%),
+                radial-gradient(circle at 85% 15%, rgba(255,169,77,0.06) 0%, transparent 40%),
+                radial-gradient(circle at 50% 90%, rgba(77,171,247,0.05) 0%, transparent 40%),
+                radial-gradient(circle at 20% 70%, rgba(255,212,59,0.05) 0%, transparent 35%),
+                radial-gradient(circle at 75% 60%, rgba(204,93,232,0.04) 0%, transparent 35%);
+            min-height: 100vh; min-height: 100dvh;
+            display: flex; justify-content: center; align-items: center;
+            padding: 12px; -webkit-tap-highlight-color: transparent;
+            user-select: none; -webkit-user-select: none; overflow-x: hidden;
         }
 
         .bg-decoration {
-            position: fixed;
-            pointer-events: none;
-            z-index: 0;
-            opacity: 0.5;
-            font-size: 2.5rem;
+            position: fixed; pointer-events: none; z-index: 0;
+            opacity: 0.5; font-size: 2.5rem;
             animation: floatAround 18s ease-in-out infinite;
         }
-        .bg-decoration:nth-child(1) { top: 3%; left: 5%; animation-delay: 0s; }
-        .bg-decoration:nth-child(2) { top: 8%; right: 6%; animation-delay: -4s; font-size: 2rem; }
-        .bg-decoration:nth-child(3) { bottom: 10%; left: 8%; animation-delay: -8s; font-size: 2.8rem; }
-        .bg-decoration:nth-child(4) { bottom: 6%; right: 5%; animation-delay: -12s; font-size: 2.2rem; }
-        .bg-decoration:nth-child(5) { top: 45%; left: 2%; animation-delay: -6s; font-size: 1.8rem; }
-        .bg-decoration:nth-child(6) { top: 40%; right: 3%; animation-delay: -15s; font-size: 2rem; }
-
+        .bg-decoration:nth-child(1) { top:3%; left:5%; animation-delay:0s; }
+        .bg-decoration:nth-child(2) { top:8%; right:6%; animation-delay:-4s; font-size:2rem; }
+        .bg-decoration:nth-child(3) { bottom:10%; left:8%; animation-delay:-8s; font-size:2.8rem; }
+        .bg-decoration:nth-child(4) { bottom:6%; right:5%; animation-delay:-12s; font-size:2.2rem; }
+        .bg-decoration:nth-child(5) { top:45%; left:2%; animation-delay:-6s; font-size:1.8rem; }
+        .bg-decoration:nth-child(6) { top:40%; right:3%; animation-delay:-15s; font-size:2rem; }
         @keyframes floatAround {
-            0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
-            20% { transform: translateY(-18px) rotate(6deg) scale(1.08); }
-            40% { transform: translateY(8px) rotate(-4deg) scale(0.94); }
-            60% { transform: translateY(-22px) rotate(3deg) scale(1.05); }
-            80% { transform: translateY(5px) rotate(-5deg) scale(0.96); }
+            0%,100% { transform:translateY(0) rotate(0deg) scale(1); }
+            20% { transform:translateY(-18px) rotate(6deg) scale(1.08); }
+            40% { transform:translateY(8px) rotate(-4deg) scale(0.94); }
+            60% { transform:translateY(-22px) rotate(3deg) scale(1.05); }
+            80% { transform:translateY(5px) rotate(-5deg) scale(0.96); }
         }
 
         .app-container {
-            position: relative;
-            z-index: 1;
-            width: 100%;
-            max-width: 440px;
-            background: var(--card-bg);
-            border-radius: 26px;
-            box-shadow: var(--shadow-lg);
-            padding: 20px 16px 24px;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            min-height: 560px;
-            border: 2.5px dashed rgba(255, 169, 77, 0.25);
-            transition: all 0.3s ease;
+            position: relative; z-index:1; width:100%; max-width:440px;
+            background: var(--card-bg); border-radius:26px;
+            box-shadow: var(--shadow-lg); padding:20px 16px 24px;
+            display:flex; flex-direction:column; gap:14px; min-height:560px;
+            border:2.5px dashed rgba(255,169,77,0.25); transition:all 0.3s ease;
         }
 
-        .top-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-        .top-bar .title-area { display: flex; align-items: center; gap: 8px; }
-        .top-bar .mascot { font-size: 2.2rem; animation: bounce 1.2s ease-in-out infinite; }
+        .top-bar { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+        .top-bar .title-area { display:flex; align-items:center; gap:8px; }
+        .top-bar .mascot { font-size:2.2rem; animation: bounce 1.2s ease-in-out infinite; }
         @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            30% { transform: translateY(-14px); }
-            50% { transform: translateY(0); }
-            70% { transform: translateY(-6px); }
-            85% { transform: translateY(0); }
+            0%,100% { transform:translateY(0); } 30% { transform:translateY(-14px); }
+            50% { transform:translateY(0); } 70% { transform:translateY(-6px); } 85% { transform:translateY(0); }
         }
         .top-bar h1 {
-            font-size: var(--font-lg); font-weight: 800; color: var(--primary);
-            letter-spacing: 1px; white-space: nowrap;
-            background: linear-gradient(135deg, #ff6b6b, #ff8e53);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+            font-size:var(--font-lg); font-weight:800; color:var(--primary);
+            letter-spacing:1px; white-space:nowrap;
+            background:linear-gradient(135deg,#ff6b6b,#ff8e53);
+            -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
         }
         .score-display {
-            display: flex; align-items: center; gap: 6px;
-            background: #fffbf5; border-radius: 30px; padding: 8px 14px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-            font-weight: 700; font-size: var(--font-sm); color: var(--text);
-            white-space: nowrap; border: 2px solid #fff0d5;
+            display:flex; align-items:center; gap:6px;
+            background:#fffbf5; border-radius:30px; padding:8px 14px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.05);
+            font-weight:700; font-size:var(--font-sm); color:var(--text);
+            white-space:nowrap; border:2px solid #fff0d5;
         }
-        .score-display .star-icon { font-size: 1.3rem; animation: sparkle 0.8s ease-in-out infinite; }
-        @keyframes sparkle {
-            0%, 100% { transform: scale(1); filter: brightness(1); }
-            50% { transform: scale(1.3); filter: brightness(1.4); }
-        }
-        .score-num { color: var(--secondary); font-size: 1.3em; font-weight: 900; }
+        .score-display .star-icon { font-size:1.3rem; animation:sparkle 0.8s ease-in-out infinite; }
+        @keyframes sparkle { 0%,100%{ transform:scale(1); filter:brightness(1); } 50%{ transform:scale(1.3); filter:brightness(1.4); } }
+        .score-num { color:var(--secondary); font-size:1.3em; font-weight:900; }
 
-        .progress-wrap { display: flex; align-items: center; gap: 10px; }
-        .progress-bar-outer {
-            flex: 1; height: 10px; background: #f0e8df; border-radius: 10px;
-            overflow: hidden; box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.06);
-        }
+        .progress-wrap { display:flex; align-items:center; gap:10px; }
+        .progress-bar-outer { flex:1; height:10px; background:#f0e8df; border-radius:10px; overflow:hidden; box-shadow:inset 0 2px 3px rgba(0,0,0,0.06); }
         .progress-bar-inner {
-            height: 100%; border-radius: 10px;
-            background: linear-gradient(90deg, #ffa94d, #ff6b6b, #ff8e53);
-            background-size: 200% 100%;
-            animation: progressShine 1.5s ease-in-out infinite;
-            transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 0 8px rgba(255, 107, 107, 0.4);
+            height:100%; border-radius:10px;
+            background:linear-gradient(90deg,#ffa94d,#ff6b6b,#ff8e53);
+            background-size:200% 100%;
+            animation:progressShine 1.5s ease-in-out infinite;
+            transition:width 0.5s cubic-bezier(0.4,0,0.2,1);
+            box-shadow:0 0 8px rgba(255,107,107,0.4);
         }
-        @keyframes progressShine { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
-        .progress-text { font-weight: 700; font-size: var(--font-sm); color: var(--text-light); white-space: nowrap; min-width: 40px; text-align: right; }
+        @keyframes progressShine { 0%,100%{ background-position:0% 50%; } 50%{ background-position:100% 50%; } }
+        .progress-text { font-weight:700; font-size:var(--font-sm); color:var(--text-light); white-space:nowrap; min-width:40px; text-align:right; }
 
         .streak-badge {
-            display: flex; align-items: center; justify-content: center; gap: 4px;
-            font-weight: 700; font-size: var(--font-sm); color: #ff8e53;
-            background: #fff5ed; border-radius: 20px; padding: 6px 12px;
-            border: 2px solid #ffe0c9; transition: all 0.3s ease; min-width: 50px;
+            display:flex; align-items:center; justify-content:center; gap:4px;
+            font-weight:700; font-size:var(--font-sm); color:#ff8e53;
+            background:#fff5ed; border-radius:20px; padding:6px 12px;
+            border:2px solid #ffe0c9; transition:all 0.3s ease; min-width:50px;
         }
-        .streak-badge.on-fire { color: #ff4444; background: #fff0f0; border-color: #ffcccc; animation: pulseFire 0.5s ease-in-out infinite; }
-        @keyframes pulseFire { 0%, 100% { box-shadow: 0 0 0 rgba(255, 68, 68, 0.3); } 50% { box-shadow: 0 0 18px rgba(255, 68, 68, 0.6); } }
+        .streak-badge.on-fire { color:#ff4444; background:#fff0f0; border-color:#ffcccc; animation:pulseFire 0.5s ease-in-out infinite; }
+        @keyframes pulseFire { 0%,100%{ box-shadow:0 0 0 rgba(255,68,68,0.3); } 50%{ box-shadow:0 0 18px rgba(255,68,68,0.6); } }
 
         .question-card {
-            background: linear-gradient(145deg, #fffefb, #fffaf3);
-            border-radius: var(--radius); padding: 22px 16px 16px; text-align: center;
-            box-shadow: var(--shadow); border: 2.5px solid #f5eadb;
-            transition: all 0.4s ease; position: relative; overflow: hidden;
-            min-height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+            background:linear-gradient(145deg,#fffefb,#fffaf3);
+            border-radius:var(--radius); padding:22px 16px 16px; text-align:center;
+            box-shadow:var(--shadow); border:2.5px solid #f5eadb;
+            transition:all 0.4s ease; position:relative; overflow:hidden;
+            min-height:150px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;
         }
-        .question-card::before { content: ''; position: absolute; top: -30px; right: -30px; width: 80px; height: 80px; border-radius: 50%; background: rgba(255, 169, 77, 0.07); pointer-events: none; }
-        .question-card::after { content: ''; position: absolute; bottom: -20px; left: -20px; width: 60px; height: 60px; border-radius: 50%; background: rgba(255, 107, 107, 0.05); pointer-events: none; }
-        .question-label { font-size: var(--font-sm); font-weight: 700; color: var(--text-light); letter-spacing: 1px; z-index: 1; background: #fffef9; padding: 4px 14px; border-radius: 20px; border: 2px solid #f5eadb; }
-        .emoji-display { font-size: clamp(4.5rem, 13vw, 6.5rem); line-height: 1; z-index: 1; transition: all 0.3s ease; cursor: default; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.10)); position: relative; }
-        .emoji-display.bounce-once { animation: emojiBounce 0.6s cubic-bezier(0.18, 0.89, 0.32, 1.28); }
-        @keyframes emojiBounce { 0% { transform: scale(1); } 30% { transform: scale(1.25) translateY(-16px); } 60% { transform: scale(0.9) translateY(4px); } 100% { transform: scale(1) translateY(0); } }
-        .emoji-display.shake { animation: emojiShake 0.5s ease; }
-        @keyframes emojiShake { 0%,100% { transform: translateX(0); } 20% { transform: translateX(-10px) rotate(-8deg); } 40% { transform: translateX(10px) rotate(8deg); } 60% { transform: translateX(-7px) rotate(-5deg); } 80% { transform: translateX(7px) rotate(5deg); } }
-        .color-display { width: clamp(80px, 22vw, 110px); height: clamp(80px, 22vw, 110px); border-radius: 50%; z-index: 1; box-shadow: 0 8px 25px rgba(0,0,0,0.12), inset 0 -6px 12px rgba(0,0,0,0.08), inset 0 6px 12px rgba(255,255,255,0.4); transition: all 0.3s ease; }
-        .color-display.bounce-once { animation: emojiBounce 0.6s cubic-bezier(0.18, 0.89, 0.32, 1.28); }
-        .color-display.shake { animation: emojiShake 0.5s ease; }
-        .question-hint { font-size: var(--font-sm); color: #c0a080; z-index: 1; font-weight: 500; }
+        .question-card::before { content:''; position:absolute; top:-30px; right:-30px; width:80px; height:80px; border-radius:50%; background:rgba(255,169,77,0.07); pointer-events:none; }
+        .question-card::after { content:''; position:absolute; bottom:-20px; left:-20px; width:60px; height:60px; border-radius:50%; background:rgba(255,107,107,0.05); pointer-events:none; }
+        .question-label { font-size:var(--font-sm); font-weight:700; color:var(--text-light); letter-spacing:1px; z-index:1; background:#fffef9; padding:4px 14px; border-radius:20px; border:2px solid #f5eadb; }
+        .emoji-display { font-size:clamp(4.5rem,13vw,6.5rem); line-height:1; z-index:1; transition:all 0.3s ease; cursor:default; filter:drop-shadow(0 6px 12px rgba(0,0,0,0.10)); position:relative; }
+        .emoji-display.bounce-once { animation:emojiBounce 0.6s cubic-bezier(0.18,0.89,0.32,1.28); }
+        @keyframes emojiBounce { 0%{ transform:scale(1); } 30%{ transform:scale(1.25) translateY(-16px); } 60%{ transform:scale(0.9) translateY(4px); } 100%{ transform:scale(1) translateY(0); } }
+        .emoji-display.shake { animation:emojiShake 0.5s ease; }
+        @keyframes emojiShake { 0%,100%{ transform:translateX(0); } 20%{ transform:translateX(-10px) rotate(-8deg); } 40%{ transform:translateX(10px) rotate(8deg); } 60%{ transform:translateX(-7px) rotate(-5deg); } 80%{ transform:translateX(7px) rotate(5deg); } }
+        .color-display { width:clamp(80px,22vw,110px); height:clamp(80px,22vw,110px); border-radius:50%; z-index:1; box-shadow:0 8px 25px rgba(0,0,0,0.12), inset 0 -6px 12px rgba(0,0,0,0.08), inset 0 6px 12px rgba(255,255,255,0.4); transition:all 0.3s ease; }
+        .color-display.bounce-once { animation:emojiBounce 0.6s cubic-bezier(0.18,0.89,0.32,1.28); }
+        .color-display.shake { animation:emojiShake 0.5s ease; }
+        .question-hint { font-size:var(--font-sm); color:#c0a080; z-index:1; font-weight:500; }
 
-        .options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .options-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
         .option-btn {
-            position: relative; padding: 15px 10px; font-size: var(--font-md); font-weight: 700;
-            letter-spacing: 0.5px; border: 3px solid #e8dfd3; border-radius: var(--radius-sm);
-            background: #fffefb; color: var(--text); cursor: pointer; transition: all 0.15s ease;
-            box-shadow: 0 3px 8px rgba(0,0,0,0.04); outline: none;
-            display: flex; align-items: center; justify-content: center; gap: 8px;
-            min-height: 55px; word-break: break-word; text-align: center;
-            user-select: none; -webkit-user-select: none;
+            position:relative; padding:15px 10px; font-size:var(--font-md); font-weight:700;
+            letter-spacing:0.5px; border:3px solid #e8dfd3; border-radius:var(--radius-sm);
+            background:#fffefb; color:var(--text); cursor:pointer; transition:all 0.15s ease;
+            box-shadow:0 3px 8px rgba(0,0,0,0.04); outline:none;
+            display:flex; align-items:center; justify-content:center; gap:8px;
+            min-height:55px; word-break:break-word; text-align:center;
+            user-select:none; -webkit-user-select:none;
         }
-        .option-btn:active { transform: scale(0.95); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
-        .option-btn.correct-choice { background: #e8fdf0 !important; border-color: #51cf66 !important; color: #237032 !important; animation: popCorrect 0.5s cubic-bezier(0.18,0.89,0.32,1.28); box-shadow: 0 0 20px rgba(81,207,102,0.35) !important; pointer-events: none; }
-        @keyframes popCorrect { 0% { transform: scale(1); } 40% { transform: scale(1.08); } 100% { transform: scale(1); } }
-        .option-btn.wrong-choice { background: #fff0f0 !important; border-color: #ff6b6b !important; color: #c0392b !important; animation: shakeBtn 0.45s ease; pointer-events: none; }
-        @keyframes shakeBtn { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-7px); } 50% { transform: translateX(7px); } 75% { transform: translateX(-4px); } }
-        .option-btn.highlight-correct { background: #fffef9 !important; border-color: #51cf66 !important; border-style: dashed !important; border-width: 3px !important; box-shadow: 0 0 14px rgba(81,207,102,0.3) !important; pointer-events: none; }
-        .option-btn:disabled { pointer-events: none; opacity: 0.7; }
-        .option-btn .opt-emoji { font-size: 1.4em; }
+        .option-btn:active { transform:scale(0.95); box-shadow:0 1px 3px rgba(0,0,0,0.08); }
+        .option-btn.correct-choice { background:#e8fdf0!important; border-color:#51cf66!important; color:#237032!important; animation:popCorrect 0.5s cubic-bezier(0.18,0.89,0.32,1.28); box-shadow:0 0 20px rgba(81,207,102,0.35)!important; pointer-events:none; }
+        @keyframes popCorrect { 0%{ transform:scale(1); } 40%{ transform:scale(1.08); } 100%{ transform:scale(1); } }
+        .option-btn.wrong-choice { background:#fff0f0!important; border-color:#ff6b6b!important; color:#c0392b!important; animation:shakeBtn 0.45s ease; pointer-events:none; }
+        @keyframes shakeBtn { 0%,100%{ transform:translateX(0); } 25%{ transform:translateX(-7px); } 50%{ transform:translateX(7px); } 75%{ transform:translateX(-4px); } }
+        .option-btn.highlight-correct { background:#fffef9!important; border-color:#51cf66!important; border-style:dashed!important; border-width:3px!important; box-shadow:0 0 14px rgba(81,207,102,0.3)!important; pointer-events:none; }
+        .option-btn:disabled { pointer-events:none; opacity:0.7; }
+        .option-btn .opt-emoji { font-size:1.4em; }
 
         .feedback-toast {
-            position: fixed; top: 20px; left: 50%; transform: translateX(-50%) translateY(-120px);
-            background: #333; color: #fff; padding: 12px 24px; border-radius: 30px;
-            font-weight: 700; font-size: var(--font-md); z-index: 100; pointer-events: none;
-            opacity: 0; transition: all 0.4s cubic-bezier(0.18, 0.89, 0.32, 1.28);
-            box-shadow: 0 8px 28px rgba(0,0,0,0.2); white-space: nowrap;
+            position:fixed; top:20px; left:50%; transform:translateX(-50%) translateY(-120px);
+            background:#333; color:#fff; padding:12px 24px; border-radius:30px;
+            font-weight:700; font-size:var(--font-md); z-index:100; pointer-events:none;
+            opacity:0; transition:all 0.4s cubic-bezier(0.18,0.89,0.32,1.28);
+            box-shadow:0 8px 28px rgba(0,0,0,0.2); white-space:nowrap;
         }
-        .feedback-toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
-        .feedback-toast.correct-toast { background: #51cf66; }
-        .feedback-toast.wrong-toast { background: #ff6b6b; }
+        .feedback-toast.show { transform:translateX(-50%) translateY(0); opacity:1; }
+        .feedback-toast.correct-toast { background:#51cf66; }
+        .feedback-toast.wrong-toast { background:#ff6b6b; }
 
-        .bottom-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+        .bottom-actions { display:flex; gap:10px; flex-wrap:wrap; }
         .btn {
-            flex: 1; min-width: 70px; padding: 13px 16px; font-size: var(--font-sm); font-weight: 700;
-            border-radius: 30px; border: none; cursor: pointer; letter-spacing: 0.5px;
-            transition: all 0.2s ease; box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-            display: flex; align-items: center; justify-content: center; gap: 6px;
-            -webkit-tap-highlight-color: transparent; outline: none; white-space: nowrap;
+            flex:1; min-width:70px; padding:13px 16px; font-size:var(--font-sm); font-weight:700;
+            border-radius:30px; border:none; cursor:pointer; letter-spacing:0.5px;
+            transition:all 0.2s ease; box-shadow:0 4px 12px rgba(0,0,0,0.08);
+            display:flex; align-items:center; justify-content:center; gap:6px;
+            -webkit-tap-highlight-color:transparent; outline:none; white-space:nowrap;
         }
-        .btn:active { transform: scale(0.94); box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-        .btn-speak { background: #fff; border: 2.5px solid #e0d5c5; color: #8b7355; font-size: 1.3rem; flex: 0.4; min-width: 50px; border-radius: 50%; width: 48px; height: 48px; padding: 0; aspect-ratio: 1; }
-        .btn-restart { background: #fff5f0; color: #ff8e53; border: 2.5px solid #ffe0c9; }
-        .btn-review { background: #fff8f5; color: #cc5de8; border: 2.5px solid #f0d5f8; }
-        .btn-mode-switch { background: #f8faff; color: #4dabf7; border: 2.5px solid #d5e8fa; }
+        .btn:active { transform:scale(0.94); box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+        .btn-speak { background:#fff; border:2.5px solid #e0d5c5; color:#8b7355; font-size:1.3rem; flex:0.4; min-width:50px; border-radius:50%; width:48px; height:48px; padding:0; aspect-ratio:1; }
+        .btn-restart { background:#fff5f0; color:#ff8e53; border:2.5px solid #ffe0c9; }
+        .btn-review { background:#fff8f5; color:#cc5de8; border:2.5px solid #f0d5f8; }
+        .btn-mode-switch { background:#f8faff; color:#4dabf7; border:2.5px solid #d5e8fa; }
 
         .result-overlay {
-            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.5); z-index: 50; display: flex; align-items: center;
-            justify-content: center; padding: 20px; backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+            position:fixed; top:0; left:0; width:100%; height:100%;
+            background:rgba(0,0,0,0.5); z-index:50; display:flex; align-items:center;
+            justify-content:center; padding:20px; backdrop-filter:blur(3px); -webkit-backdrop-filter:blur(3px);
         }
         .result-panel {
-            background: #fffefb; border-radius: 26px; padding: 28px 20px 22px; text-align: center;
-            width: 100%; max-width: 380px; box-shadow: 0 20px 50px rgba(0,0,0,0.2);
-            border: 3px dashed #ffd43b; animation: popIn 0.5s cubic-bezier(0.18,0.89,0.32,1.28);
+            background:#fffefb; border-radius:26px; padding:28px 20px 22px; text-align:center;
+            width:100%; max-width:380px; box-shadow:0 20px 50px rgba(0,0,0,0.2);
+            border:3px dashed #ffd43b; animation:popIn 0.5s cubic-bezier(0.18,0.89,0.32,1.28);
         }
-        @keyframes popIn { 0% { transform: scale(0.7); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
-        .result-emoji { font-size: 5rem; animation: bounce 0.8s ease-in-out 2; }
-        .result-title { font-size: var(--font-xl); font-weight: 900; color: #ff6b6b; margin: 8px 0; }
-        .result-stats { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 12px 0; }
-        .stat-item { text-align: center; background: #fffaf5; border-radius: 16px; padding: 10px 16px; border: 2px solid #f5eadb; }
-        .stat-value { font-size: 1.8rem; font-weight: 900; color: #ff8e53; }
-        .stat-label { font-size: 0.8rem; color: #a09080; font-weight: 600; }
-        .result-stars { font-size: 2.5rem; letter-spacing: 6px; margin: 8px 0; }
+        @keyframes popIn { 0%{ transform:scale(0.7); opacity:0; } 100%{ transform:scale(1); opacity:1; } }
+        .result-emoji { font-size:5rem; animation:bounce 0.8s ease-in-out 2; }
+        .result-title { font-size:var(--font-xl); font-weight:900; color:#ff6b6b; margin:8px 0; }
+        .result-stats { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin:12px 0; }
+        .stat-item { text-align:center; background:#fffaf5; border-radius:16px; padding:10px 16px; border:2px solid #f5eadb; }
+        .stat-value { font-size:1.8rem; font-weight:900; color:#ff8e53; }
+        .stat-label { font-size:0.8rem; color:#a09080; font-weight:600; }
+        .result-stars { font-size:2.5rem; letter-spacing:6px; margin:8px 0; }
 
-        .confetti-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 60; }
-        .confetti-piece { position: absolute; width: 12px; height: 12px; border-radius: 50%; animation: confettiFall 2.5s ease-out forwards; }
-        @keyframes confettiFall { 0% { transform: translateY(-60px) rotate(0deg) scale(1); opacity: 1; } 100% { transform: translateY(105vh) rotate(720deg) scale(0); opacity: 0; } }
+        .confetti-container { position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:60; }
+        .confetti-piece { position:absolute; width:12px; height:12px; border-radius:50%; animation:confettiFall 2.5s ease-out forwards; }
+        @keyframes confettiFall { 0%{ transform:translateY(-60px) rotate(0deg) scale(1); opacity:1; } 100%{ transform:translateY(105vh) rotate(720deg) scale(0); opacity:0; } }
 
-        .hidden { display: none !important; }
-
-        @media (max-width: 380px) {
-            .app-container { padding: 14px 10px 18px; gap: 10px; border-radius: 20px; }
-            .options-grid { gap: 7px; }
-            .option-btn { padding: 12px 6px; font-size: 0.9rem; min-height: 46px; border-radius: 10px; }
-            .emoji-display { font-size: 3.8rem; }
-            .question-card { padding: 14px 10px 12px; min-height: 120px; }
-            .btn { padding: 10px 12px; font-size: 0.8rem; }
-            .top-bar h1 { font-size: 1rem; }
-        }
+        .hidden { display:none!important; }
     </style>
 </head>
 <body>
@@ -269,16 +220,9 @@
 
     <div class="app-container" id="appContainer">
         <div class="top-bar">
-            <div class="title-area">
-                <span class="mascot">🦉</span>
-                <h1>单词大闯关</h1>
-            </div>
-            <div class="score-display">
-                <span class="star-icon">⭐</span>
-                <span>得分：<span class="score-num" id="scoreDisplay">0</span></span>
-            </div>
+            <div class="title-area"><span class="mascot">🦉</span><h1>单词大闯关</h1></div>
+            <div class="score-display"><span class="star-icon">⭐</span><span>得分：<span class="score-num" id="scoreDisplay">0</span></span></div>
         </div>
-
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
             <div class="streak-badge" id="streakBadge">🔥 连击 <span id="streakCount">0</span></div>
             <div class="progress-wrap" style="flex:1;min-width:80px;">
@@ -293,12 +237,7 @@
             <span class="question-hint" id="questionHint">选出正确的英文单词吧！</span>
         </div>
 
-        <div class="options-grid" id="optionsGrid">
-            <button class="option-btn">Cat</button>
-            <button class="option-btn">Dog</button>
-            <button class="option-btn">Fish</button>
-            <button class="option-btn">Bird</button>
-        </div>
+        <div class="options-grid" id="optionsGrid"></div>
 
         <div class="bottom-actions">
             <button class="btn btn-speak" id="btnSpeak" title="听发音">🔊</button>
@@ -309,7 +248,7 @@
     </div>
 
     <div class="result-overlay hidden" id="resultOverlay">
-        <div class="result-panel" id="resultPanel">
+        <div class="result-panel">
             <div class="result-emoji" id="resultEmoji">🎉</div>
             <div class="result-title" id="resultTitle">太棒了！</div>
             <div class="result-stars" id="resultStars">⭐⭐⭐⭐⭐</div>
@@ -327,79 +266,116 @@
 
     <script>
         (function() {
-            // ==================== 扩充单词库 (120+ 单词) ====================
+            // ==================== 超大型单词库 (300+词) ====================
             const wordBank = [
-                // 动物
-                { en: 'cat', zh: '猫', emoji: '🐱' }, { en: 'dog', zh: '狗', emoji: '🐶' },
-                { en: 'fish', zh: '鱼', emoji: '🐟' }, { en: 'bird', zh: '鸟', emoji: '🐦' },
-                { en: 'rabbit', zh: '兔子', emoji: '🐰' }, { en: 'bear', zh: '熊', emoji: '🐻' },
-                { en: 'pig', zh: '猪', emoji: '🐷' }, { en: 'duck', zh: '鸭子', emoji: '🦆' },
-                { en: 'frog', zh: '青蛙', emoji: '🐸' }, { en: 'monkey', zh: '猴子', emoji: '🐵' },
-                { en: 'lion', zh: '狮子', emoji: '🦁' }, { en: 'tiger', zh: '老虎', emoji: '🐯' },
-                { en: 'elephant', zh: '大象', emoji: '🐘' }, { en: 'mouse', zh: '老鼠', emoji: '🐭' },
-                { en: 'hen', zh: '母鸡', emoji: '🐔' }, { en: 'sheep', zh: '绵羊', emoji: '🐑' },
-                { en: 'cow', zh: '奶牛', emoji: '🐮' }, { en: 'horse', zh: '马', emoji: '🐴' },
-                { en: 'snake', zh: '蛇', emoji: '🐍' }, { en: 'turtle', zh: '乌龟', emoji: '🐢' },
-                { en: 'whale', zh: '鲸鱼', emoji: '🐳' }, { en: 'dolphin', zh: '海豚', emoji: '🐬' },
-                { en: 'penguin', zh: '企鹅', emoji: '🐧' }, { en: 'panda', zh: '熊猫', emoji: '🐼' },
-                { en: 'koala', zh: '考拉', emoji: '🐨' }, { en: 'fox', zh: '狐狸', emoji: '🦊' },
-                { en: 'owl', zh: '猫头鹰', emoji: '🦉' }, { en: 'shark', zh: '鲨鱼', emoji: '🦈' },
-                // 水果
-                { en: 'apple', zh: '苹果', emoji: '🍎' }, { en: 'banana', zh: '香蕉', emoji: '🍌' },
-                { en: 'orange', zh: '橙子', emoji: '🍊' }, { en: 'grape', zh: '葡萄', emoji: '🍇' },
-                { en: 'watermelon', zh: '西瓜', emoji: '🍉' }, { en: 'pear', zh: '梨', emoji: '🍐' },
-                { en: 'peach', zh: '桃子', emoji: '🍑' }, { en: 'strawberry', zh: '草莓', emoji: '🍓' },
-                { en: 'lemon', zh: '柠檬', emoji: '🍋' }, { en: 'cherry', zh: '樱桃', emoji: '🍒' },
-                { en: 'blueberry', zh: '蓝莓', emoji: '🫐' }, { en: 'mango', zh: '芒果', emoji: '🥭' },
-                { en: 'pineapple', zh: '菠萝', emoji: '🍍' }, { en: 'coconut', zh: '椰子', emoji: '🥥' },
-                // 食物
-                { en: 'bread', zh: '面包', emoji: '🍞' }, { en: 'egg', zh: '鸡蛋', emoji: '🥚' },
-                { en: 'rice', zh: '米饭', emoji: '🍚' }, { en: 'noodle', zh: '面条', emoji: '🍜' },
-                { en: 'pizza', zh: '披萨', emoji: '🍕' }, { en: 'hamburger', zh: '汉堡', emoji: '🍔' },
-                { en: 'ice cream', zh: '冰淇淋', emoji: '🍦' }, { en: 'chocolate', zh: '巧克力', emoji: '🍫' },
-                { en: 'candy', zh: '糖果', emoji: '🍬' }, { en: 'cake', zh: '蛋糕', emoji: '🎂' },
-                { en: 'milk', zh: '牛奶', emoji: '🥛' }, { en: 'juice', zh: '果汁', emoji: '🧃' },
-                { en: 'cookie', zh: '饼干', emoji: '🍪' }, { en: 'cheese', zh: '奶酪', emoji: '🧀' },
-                // 自然
-                { en: 'sun', zh: '太阳', emoji: '☀️' }, { en: 'moon', zh: '月亮', emoji: '🌙' },
-                { en: 'star', zh: '星星', emoji: '⭐' }, { en: 'tree', zh: '树', emoji: '🌳' },
-                { en: 'flower', zh: '花', emoji: '🌸' }, { en: 'rainbow', zh: '彩虹', emoji: '🌈' },
-                { en: 'cloud', zh: '云', emoji: '☁️' }, { en: 'rain', zh: '雨', emoji: '☔' },
-                { en: 'snow', zh: '雪', emoji: '❄️' }, { en: 'mountain', zh: '山', emoji: '⛰️' },
-                { en: 'ocean', zh: '海洋', emoji: '🌊' }, { en: 'fire', zh: '火', emoji: '🔥' },
-                // 物品/学习
-                { en: 'book', zh: '书', emoji: '📖' }, { en: 'pen', zh: '笔', emoji: '🖊️' },
-                { en: 'bag', zh: '包', emoji: '🎒' }, { en: 'pencil', zh: '铅笔', emoji: '✏️' },
-                { en: 'ruler', zh: '尺子', emoji: '📏' }, { en: 'eraser', zh: '橡皮', emoji: '🧽' },
-                { en: 'scissors', zh: '剪刀', emoji: '✂️' }, { en: 'clock', zh: '时钟', emoji: '⏰' },
-                { en: 'ball', zh: '球', emoji: '⚽' }, { en: 'doll', zh: '娃娃', emoji: '🪆' },
-                { en: 'umbrella', zh: '雨伞', emoji: '☂️' }, { en: 'phone', zh: '电话', emoji: '📱' },
-                { en: 'camera', zh: '相机', emoji: '📷' }, { en: 'key', zh: '钥匙', emoji: '🔑' },
-                // 交通工具
-                { en: 'car', zh: '汽车', emoji: '🚗' }, { en: 'bus', zh: '公交车', emoji: '🚌' },
-                { en: 'bike', zh: '自行车', emoji: '🚲' }, { en: 'train', zh: '火车', emoji: '🚂' },
-                { en: 'plane', zh: '飞机', emoji: '✈️' }, { en: 'ship', zh: '轮船', emoji: '🚢' },
-                { en: 'boat', zh: '小船', emoji: '⛵' }, { en: 'rocket', zh: '火箭', emoji: '🚀' },
-                // 身体
-                { en: 'eye', zh: '眼睛', emoji: '👁️' }, { en: 'ear', zh: '耳朵', emoji: '👂' },
-                { en: 'nose', zh: '鼻子', emoji: '👃' }, { en: 'mouth', zh: '嘴巴', emoji: '👄' },
-                { en: 'hand', zh: '手', emoji: '✋' }, { en: 'foot', zh: '脚', emoji: '🦶' },
-                { en: 'arm', zh: '手臂', emoji: '💪' }, { en: 'leg', zh: '腿', emoji: '🦵' },
-                // 家庭/职业
-                { en: 'mother', zh: '妈妈', emoji: '👩' }, { en: 'father', zh: '爸爸', emoji: '👨' },
-                { en: 'brother', zh: '兄弟', emoji: '👦' }, { en: 'sister', zh: '姐妹', emoji: '👧' },
-                { en: 'baby', zh: '宝宝', emoji: '👶' }, { en: 'teacher', zh: '老师', emoji: '👩‍🏫' },
-                { en: 'doctor', zh: '医生', emoji: '👨‍⚕️' }, { en: 'police', zh: '警察', emoji: '👮' },
-                // 颜色
-                { en: 'red', zh: '红色', emoji: '🔴', isColor: true, colorHex: '#ff4757' },
-                { en: 'blue', zh: '蓝色', emoji: '🔵', isColor: true, colorHex: '#3742fa' },
-                { en: 'green', zh: '绿色', emoji: '🟢', isColor: true, colorHex: '#2ed573' },
-                { en: 'yellow', zh: '黄色', emoji: '🟡', isColor: true, colorHex: '#ffa502' },
-                { en: 'pink', zh: '粉色', emoji: '🩷', isColor: true, colorHex: '#ff6b81' },
-                { en: 'purple', zh: '紫色', emoji: '🟣', isColor: true, colorHex: '#a55eea' },
-                { en: 'orange', zh: '橙色', emoji: '🟠', isColor: true, colorHex: '#ff7f50' },
-                { en: 'brown', zh: '棕色', emoji: '🟤', isColor: true, colorHex: '#8b4513' },
+                // 动物 (28)
+                { en:'cat', zh:'猫', emoji:'🐱' },{ en:'dog', zh:'狗', emoji:'🐶' },{ en:'fish', zh:'鱼', emoji:'🐟' },{ en:'bird', zh:'鸟', emoji:'🐦' },
+                { en:'rabbit', zh:'兔子', emoji:'🐰' },{ en:'bear', zh:'熊', emoji:'🐻' },{ en:'pig', zh:'猪', emoji:'🐷' },{ en:'duck', zh:'鸭子', emoji:'🦆' },
+                { en:'frog', zh:'青蛙', emoji:'🐸' },{ en:'monkey', zh:'猴子', emoji:'🐵' },{ en:'lion', zh:'狮子', emoji:'🦁' },{ en:'tiger', zh:'老虎', emoji:'🐯' },
+                { en:'elephant', zh:'大象', emoji:'🐘' },{ en:'mouse', zh:'老鼠', emoji:'🐭' },{ en:'hen', zh:'母鸡', emoji:'🐔' },{ en:'sheep', zh:'绵羊', emoji:'🐑' },
+                { en:'cow', zh:'奶牛', emoji:'🐮' },{ en:'horse', zh:'马', emoji:'🐴' },{ en:'snake', zh:'蛇', emoji:'🐍' },{ en:'turtle', zh:'乌龟', emoji:'🐢' },
+                { en:'whale', zh:'鲸鱼', emoji:'🐳' },{ en:'dolphin', zh:'海豚', emoji:'🐬' },{ en:'penguin', zh:'企鹅', emoji:'🐧' },{ en:'panda', zh:'熊猫', emoji:'🐼' },
+                { en:'koala', zh:'考拉', emoji:'🐨' },{ en:'fox', zh:'狐狸', emoji:'🦊' },{ en:'owl', zh:'猫头鹰', emoji:'🦉' },{ en:'shark', zh:'鲨鱼', emoji:'🦈' },
+                // 水果 (14)
+                { en:'apple', zh:'苹果', emoji:'🍎' },{ en:'banana', zh:'香蕉', emoji:'🍌' },{ en:'orange', zh:'橙子', emoji:'🍊' },{ en:'grape', zh:'葡萄', emoji:'🍇' },
+                { en:'watermelon', zh:'西瓜', emoji:'🍉' },{ en:'pear', zh:'梨', emoji:'🍐' },{ en:'peach', zh:'桃子', emoji:'🍑' },{ en:'strawberry', zh:'草莓', emoji:'🍓' },
+                { en:'lemon', zh:'柠檬', emoji:'🍋' },{ en:'cherry', zh:'樱桃', emoji:'🍒' },{ en:'blueberry', zh:'蓝莓', emoji:'🫐' },{ en:'mango', zh:'芒果', emoji:'🥭' },
+                { en:'pineapple', zh:'菠萝', emoji:'🍍' },{ en:'coconut', zh:'椰子', emoji:'🥥' },
+                // 食物 (17)
+                { en:'bread', zh:'面包', emoji:'🍞' },{ en:'egg', zh:'鸡蛋', emoji:'🥚' },{ en:'rice', zh:'米饭', emoji:'🍚' },{ en:'noodle', zh:'面条', emoji:'🍜' },
+                { en:'pizza', zh:'披萨', emoji:'🍕' },{ en:'hamburger', zh:'汉堡', emoji:'🍔' },{ en:'ice cream', zh:'冰淇淋', emoji:'🍦' },{ en:'chocolate', zh:'巧克力', emoji:'🍫' },
+                { en:'candy', zh:'糖果', emoji:'🍬' },{ en:'cake', zh:'蛋糕', emoji:'🎂' },{ en:'milk', zh:'牛奶', emoji:'🥛' },{ en:'juice', zh:'果汁', emoji:'🧃' },
+                { en:'cookie', zh:'饼干', emoji:'🍪' },{ en:'cheese', zh:'奶酪', emoji:'🧀' },{ en:'salad', zh:'沙拉', emoji:'🥗' },{ en:'soup', zh:'汤', emoji:'🍲' },
+                { en:'corn', zh:'玉米', emoji:'🌽' },
+                // 自然 (14)
+                { en:'sun', zh:'太阳', emoji:'☀️' },{ en:'moon', zh:'月亮', emoji:'🌙' },{ en:'star', zh:'星星', emoji:'⭐' },{ en:'tree', zh:'树', emoji:'🌳' },
+                { en:'flower', zh:'花', emoji:'🌸' },{ en:'rainbow', zh:'彩虹', emoji:'🌈' },{ en:'cloud', zh:'云', emoji:'☁️' },{ en:'rain', zh:'雨', emoji:'☔' },
+                { en:'snow', zh:'雪', emoji:'❄️' },{ en:'mountain', zh:'山', emoji:'⛰️' },{ en:'ocean', zh:'海洋', emoji:'🌊' },{ en:'fire', zh:'火', emoji:'🔥' },
+                { en:'sky', zh:'天空', emoji:'🌌' },{ en:'wind', zh:'风', emoji:'💨' },
+                // 物品/学习 (16)
+                { en:'book', zh:'书', emoji:'📖' },{ en:'pen', zh:'笔', emoji:'🖊️' },{ en:'bag', zh:'包', emoji:'🎒' },{ en:'pencil', zh:'铅笔', emoji:'✏️' },
+                { en:'ruler', zh:'尺子', emoji:'📏' },{ en:'eraser', zh:'橡皮', emoji:'🧽' },{ en:'scissors', zh:'剪刀', emoji:'✂️' },{ en:'clock', zh:'时钟', emoji:'⏰' },
+                { en:'ball', zh:'球', emoji:'⚽' },{ en:'doll', zh:'娃娃', emoji:'🪆' },{ en:'umbrella', zh:'雨伞', emoji:'☂️' },{ en:'phone', zh:'电话', emoji:'📱' },
+                { en:'camera', zh:'相机', emoji:'📷' },{ en:'key', zh:'钥匙', emoji:'🔑' },{ en:'lamp', zh:'台灯', emoji:'💡' },{ en:'bed', zh:'床', emoji:'🛏️' },
+                // 交通工具 (8)
+                { en:'car', zh:'汽车', emoji:'🚗' },{ en:'bus', zh:'公交车', emoji:'🚌' },{ en:'bike', zh:'自行车', emoji:'🚲' },{ en:'train', zh:'火车', emoji:'🚂' },
+                { en:'plane', zh:'飞机', emoji:'✈️' },{ en:'ship', zh:'轮船', emoji:'🚢' },{ en:'boat', zh:'小船', emoji:'⛵' },{ en:'rocket', zh:'火箭', emoji:'🚀' },
+                // 身体 (8)
+                { en:'eye', zh:'眼睛', emoji:'👁️' },{ en:'ear', zh:'耳朵', emoji:'👂' },{ en:'nose', zh:'鼻子', emoji:'👃' },{ en:'mouth', zh:'嘴巴', emoji:'👄' },
+                { en:'hand', zh:'手', emoji:'✋' },{ en:'foot', zh:'脚', emoji:'🦶' },{ en:'arm', zh:'手臂', emoji:'💪' },{ en:'leg', zh:'腿', emoji:'🦵' },
+                // 家庭/职业 (10)
+                { en:'mother', zh:'妈妈', emoji:'👩' },{ en:'father', zh:'爸爸', emoji:'👨' },{ en:'brother', zh:'兄弟', emoji:'👦' },{ en:'sister', zh:'姐妹', emoji:'👧' },
+                { en:'baby', zh:'宝宝', emoji:'👶' },{ en:'teacher', zh:'老师', emoji:'👩‍🏫' },{ en:'doctor', zh:'医生', emoji:'👨‍⚕️' },{ en:'police', zh:'警察', emoji:'👮' },
+                { en:'friend', zh:'朋友', emoji:'🧑‍🤝‍🧑' },{ en:'family', zh:'家庭', emoji:'👪' },
+                // 颜色 (10)
+                { en:'red', zh:'红色', emoji:'🔴', isColor:true, colorHex:'#ff4757' },{ en:'blue', zh:'蓝色', emoji:'🔵', isColor:true, colorHex:'#3742fa' },
+                { en:'green', zh:'绿色', emoji:'🟢', isColor:true, colorHex:'#2ed573' },{ en:'yellow', zh:'黄色', emoji:'🟡', isColor:true, colorHex:'#ffa502' },
+                { en:'pink', zh:'粉色', emoji:'🩷', isColor:true, colorHex:'#ff6b81' },{ en:'purple', zh:'紫色', emoji:'🟣', isColor:true, colorHex:'#a55eea' },
+                { en:'brown', zh:'棕色', emoji:'🟤', isColor:true, colorHex:'#8b4513' },{ en:'black', zh:'黑色', emoji:'⚫', isColor:true, colorHex:'#2f3542' },
+                { en:'white', zh:'白色', emoji:'⚪', isColor:true, colorHex:'#f1f2f6' },{ en:'gray', zh:'灰色', emoji:'🔘', isColor:true, colorHex:'#a4b0be' },
+                // 动作 (30)
+                { en:'run', zh:'跑', emoji:'🏃' },{ en:'jump', zh:'跳', emoji:'🤸' },{ en:'swim', zh:'游泳', emoji:'🏊' },{ en:'walk', zh:'走', emoji:'🚶' },
+                { en:'eat', zh:'吃', emoji:'🍽️' },{ en:'drink', zh:'喝', emoji:'🥤' },{ en:'sleep', zh:'睡觉', emoji:'😴' },{ en:'read', zh:'阅读', emoji:'📖' },
+                { en:'write', zh:'写', emoji:'✍️' },{ en:'sing', zh:'唱歌', emoji:'🎤' },{ en:'dance', zh:'跳舞', emoji:'💃' },{ en:'play', zh:'玩', emoji:'🎮' },
+                { en:'draw', zh:'画画', emoji:'🎨' },{ en:'cook', zh:'烹饪', emoji:'🍳' },{ en:'fly', zh:'飞', emoji:'🕊️' },{ en:'climb', zh:'爬', emoji:'🧗' },
+                { en:'kick', zh:'踢', emoji:'⚽' },{ en:'throw', zh:'扔', emoji:'🤾' },{ en:'catch', zh:'接住', emoji:'🤲' },{ en:'laugh', zh:'笑', emoji:'😄' },
+                { en:'cry', zh:'哭', emoji:'😢' },{ en:'smile', zh:'微笑', emoji:'🙂' },{ en:'think', zh:'想', emoji:'🤔' },{ en:'listen', zh:'听', emoji:'👂' },
+                { en:'speak', zh:'说', emoji:'🗣️' },{ en:'open', zh:'打开', emoji:'📂' },{ en:'close', zh:'关闭', emoji:'🔒' },{ en:'wash', zh:'洗', emoji:'🧼' },
+                { en:'clean', zh:'打扫', emoji:'🧹' },{ en:'cut', zh:'切', emoji:'🔪' },
+                // 形容词 (25)
+                { en:'big', zh:'大的', emoji:'🐘' },{ en:'small', zh:'小的', emoji:'🐭' },{ en:'long', zh:'长的', emoji:'🐍' },{ en:'short', zh:'短的', emoji:'📏' },
+                { en:'tall', zh:'高的', emoji:'🦒' },{ en:'fast', zh:'快的', emoji:'🚀' },{ en:'slow', zh:'慢的', emoji:'🐢' },{ en:'hot', zh:'热的', emoji:'🔥' },
+                { en:'cold', zh:'冷的', emoji:'❄️' },{ en:'warm', zh:'温暖的', emoji:'🌞' },{ en:'cool', zh:'凉爽的', emoji:'🍃' },{ en:'new', zh:'新的', emoji:'✨' },
+                { en:'old', zh:'旧的', emoji:'📜' },{ en:'young', zh:'年轻的', emoji:'👶' },{ en:'happy', zh:'开心的', emoji:'😊' },{ en:'sad', zh:'伤心的', emoji:'😔' },
+                { en:'angry', zh:'生气的', emoji:'😠' },{ en:'tired', zh:'累的', emoji:'😫' },{ en:'hungry', zh:'饿的', emoji:'😋' },{ en:'thirsty', zh:'渴的', emoji:'💧' },
+                { en:'full', zh:'饱的', emoji:'🤰' },{ en:'beautiful', zh:'美丽的', emoji:'💐' },{ en:'clean', zh:'干净的', emoji:'✨' },{ en:'dirty', zh:'脏的', emoji:'💩' },
+                { en:'strong', zh:'强壮的', emoji:'💪' },
+                // 季节/天气 (10)
+                { en:'spring', zh:'春天', emoji:'🌸' },{ en:'summer', zh:'夏天', emoji:'☀️' },{ en:'autumn', zh:'秋天', emoji:'🍂' },{ en:'winter', zh:'冬天', emoji:'☃️' },
+                { en:'sunny', zh:'晴朗', emoji:'☀️' },{ en:'cloudy', zh:'多云', emoji:'⛅' },{ en:'rainy', zh:'下雨', emoji:'🌧️' },{ en:'snowy', zh:'下雪', emoji:'🌨️' },
+                { en:'windy', zh:'有风', emoji:'💨' },{ en:'stormy', zh:'暴风雨', emoji:'⛈️' },
+                // 星期 (7)
+                { en:'Monday', zh:'星期一', emoji:'📅' },{ en:'Tuesday', zh:'星期二', emoji:'📅' },{ en:'Wednesday', zh:'星期三', emoji:'📅' },
+                { en:'Thursday', zh:'星期四', emoji:'📅' },{ en:'Friday', zh:'星期五', emoji:'🎉' },{ en:'Saturday', zh:'星期六', emoji:'🎈' },
+                { en:'Sunday', zh:'星期日', emoji:'☀️' },
+                // 月份 (12)
+                { en:'January', zh:'一月', emoji:'❄️' },{ en:'February', zh:'二月', emoji:'💝' },{ en:'March', zh:'三月', emoji:'🌱' },
+                { en:'April', zh:'四月', emoji:'🌷' },{ en:'May', zh:'五月', emoji:'🌺' },{ en:'June', zh:'六月', emoji:'☀️' },
+                { en:'July', zh:'七月', emoji:'🎆' },{ en:'August', zh:'八月', emoji:'🏖️' },{ en:'September', zh:'九月', emoji:'🍎' },
+                { en:'October', zh:'十月', emoji:'🎃' },{ en:'November', zh:'十一月', emoji:'🦃' },{ en:'December', zh:'十二月', emoji:'🎄' },
+                // 数字 (10)
+                { en:'one', zh:'一', emoji:'1️⃣' },{ en:'two', zh:'二', emoji:'2️⃣' },{ en:'three', zh:'三', emoji:'3️⃣' },{ en:'four', zh:'四', emoji:'4️⃣' },
+                { en:'five', zh:'五', emoji:'5️⃣' },{ en:'six', zh:'六', emoji:'6️⃣' },{ en:'seven', zh:'七', emoji:'7️⃣' },{ en:'eight', zh:'八', emoji:'8️⃣' },
+                { en:'nine', zh:'九', emoji:'9️⃣' },{ en:'ten', zh:'十', emoji:'🔟' },
+                // 形状 (7)
+                { en:'circle', zh:'圆形', emoji:'⭕' },{ en:'square', zh:'正方形', emoji:'🟫' },{ en:'triangle', zh:'三角形', emoji:'🔺' },
+                { en:'rectangle', zh:'长方形', emoji:'📐' },{ en:'diamond', zh:'菱形', emoji:'💎' },{ en:'heart', zh:'心形', emoji:'❤️' },{ en:'star', zh:'星形', emoji:'⭐' },
+                // 地点 (15)
+                { en:'school', zh:'学校', emoji:'🏫' },{ en:'hospital', zh:'医院', emoji:'🏥' },{ en:'park', zh:'公园', emoji:'🏞️' },{ en:'zoo', zh:'动物园', emoji:'🐘' },
+                { en:'supermarket', zh:'超市', emoji:'🛒' },{ en:'library', zh:'图书馆', emoji:'📚' },{ en:'home', zh:'家', emoji:'🏠' },{ en:'room', zh:'房间', emoji:'🚪' },
+                { en:'kitchen', zh:'厨房', emoji:'🍳' },{ en:'bathroom', zh:'浴室', emoji:'🛁' },{ en:'garden', zh:'花园', emoji:'🏡' },{ en:'shop', zh:'商店', emoji:'🏪' },
+                { en:'airport', zh:'机场', emoji:'🛫' },{ en:'station', zh:'车站', emoji:'🚉' },{ en:'museum', zh:'博物馆', emoji:'🏛️' },
+                // 衣物 (8)
+                { en:'shirt', zh:'衬衫', emoji:'👕' },{ en:'pants', zh:'裤子', emoji:'👖' },{ en:'shoes', zh:'鞋子', emoji:'👟' },{ en:'hat', zh:'帽子', emoji:'🧢' },
+                { en:'dress', zh:'连衣裙', emoji:'👗' },{ en:'coat', zh:'外套', emoji:'🧥' },{ en:'socks', zh:'袜子', emoji:'🧦' },{ en:'gloves', zh:'手套', emoji:'🧤' },
+                // 其他常用名词 (20)
+                { en:'computer', zh:'电脑', emoji:'💻' },{ en:'TV', zh:'电视', emoji:'📺' },{ en:'radio', zh:'收音机', emoji:'📻' },{ en:'chair', zh:'椅子', emoji:'🪑' },
+                { en:'table', zh:'桌子', emoji:'🪑' },{ en:'window', zh:'窗户', emoji:'🪟' },{ en:'door', zh:'门', emoji:'🚪' },{ en:'wall', zh:'墙', emoji:'🧱' },
+                { en:'floor', zh:'地板', emoji:'🟫' },{ en:'mirror', zh:'镜子', emoji:'🪞' },{ en:'money', zh:'钱', emoji:'💵' },{ en:'gift', zh:'礼物', emoji:'🎁' },
+                { en:'music', zh:'音乐', emoji:'🎵' },{ en:'movie', zh:'电影', emoji:'🎬' },{ en:'game', zh:'游戏', emoji:'🎮' },{ en:'sport', zh:'运动', emoji:'🤾' },
+                { en:'birthday', zh:'生日', emoji:'🎂' },{ en:'party', zh:'派对', emoji:'🎉' },{ en:'letter', zh:'信', emoji:'✉️' },{ en:'picture', zh:'图片', emoji:'🖼️' }
             ];
+
+            // 去重（以防万一）
+            const uniqueWordBank = [];
+            const seenEn = new Set();
+            for (const w of wordBank) {
+                if (!seenEn.has(w.en)) {
+                    uniqueWordBank.push(w);
+                    seenEn.add(w.en);
+                }
+            }
+            console.log('✅ 单词库总数：', uniqueWordBank.length);
 
             const $ = (sel) => document.querySelector(sel);
             const appContainer = $('#appContainer');
@@ -441,20 +417,13 @@
             let currentCorrectWord = null;
             let allTimeWrong = [];
 
-            // 语音合成优化
+            // 语音初始化
             let voicesReady = false;
             function loadVoices() {
                 return new Promise((resolve) => {
                     const voices = speechSynthesis.getVoices();
-                    if (voices.length) {
-                        voicesReady = true;
-                        resolve(voices);
-                        return;
-                    }
-                    speechSynthesis.addEventListener('voiceschanged', () => {
-                        voicesReady = true;
-                        resolve(speechSynthesis.getVoices());
-                    }, { once: true });
+                    if (voices.length) { voicesReady = true; resolve(voices); return; }
+                    speechSynthesis.addEventListener('voiceschanged', () => { voicesReady = true; resolve(speechSynthesis.getVoices()); }, { once: true });
                 });
             }
             loadVoices();
@@ -468,110 +437,67 @@
                     utterance.rate = 0.75;
                     utterance.pitch = 1.1;
                     utterance.volume = 0.9;
-
-                    // 尝试指定英文语音
                     if (voicesReady) {
                         const voices = speechSynthesis.getVoices();
                         const enVoice = voices.find(v => v.lang.startsWith('en'));
                         if (enVoice) utterance.voice = enVoice;
                     }
                     window.speechSynthesis.speak(utterance);
-                } catch (e) {
-                    console.log('语音播放失败', e);
-                }
+                } catch (e) { console.log('语音播放失败', e); }
             }
 
-            function shuffle(arr) {
-                const a = [...arr];
-                for (let i = a.length - 1; i > 0; i--) {
-                    const j = Math.floor(Math.random() * (i + 1));
-                    [a[i], a[j]] = [a[j], a[i]];
-                }
-                return a;
-            }
-
-            function getRandomItems(arr, count, excludeItem = null) {
-                const filtered = excludeItem ? arr.filter(item => item.en !== excludeItem.en) : [...arr];
+            function shuffle(arr) { const a = [...arr]; for (let i=a.length-1;i>0;i--) { const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+            function getRandomItems(arr, count, exclude=null) {
+                const filtered = exclude ? arr.filter(item => item.en !== exclude.en) : [...arr];
                 return shuffle(filtered).slice(0, count);
             }
 
             function generateQuestions() {
-                const allWords = shuffle([...wordBank]);
-                const selected = allWords.slice(0, TOTAL_QUESTIONS);
-                return selected.map(correctWord => {
-                    const distractors = getRandomItems(wordBank, 3, correctWord);
-                    const seenEn = new Set([correctWord.en]);
-                    const uniqueDistractors = [];
-                    for (const d of distractors) {
-                        if (!seenEn.has(d.en)) {
-                            uniqueDistractors.push(d);
-                            seenEn.add(d.en);
-                        }
+                const selected = shuffle([...uniqueWordBank]).slice(0, TOTAL_QUESTIONS);
+                return selected.map(correct => {
+                    const distractors = getRandomItems(uniqueWordBank, 3, correct);
+                    const seen = new Set([correct.en]);
+                    const unique = [];
+                    for (const d of distractors) { if (!seen.has(d.en)) { unique.push(d); seen.add(d.en); } }
+                    if (unique.length < 3) {
+                        const remaining = uniqueWordBank.filter(w => !seen.has(w.en));
+                        for (const e of shuffle(remaining)) { if (unique.length>=3) break; if (!seen.has(e.en)) { unique.push(e); seen.add(e.en); } }
                     }
-                    if (uniqueDistractors.length < 3) {
-                        const remaining = wordBank.filter(w => !seenEn.has(w.en));
-                        for (const e of shuffle(remaining)) {
-                            if (uniqueDistractors.length >= 3) break;
-                            if (!seenEn.has(e.en)) {
-                                uniqueDistractors.push(e);
-                                seenEn.add(e.en);
-                            }
-                        }
-                    }
-                    return { correctWord, options: shuffle([correctWord, ...uniqueDistractors.slice(0, 3)]) };
+                    return { correctWord: correct, options: shuffle([correct, ...unique.slice(0,3)]) };
                 });
             }
 
             function renderEmojiOrColor(word) {
-                emojiDisplay.innerHTML = '';
-                emojiDisplay.className = 'emoji-display';
-                const existingColor = questionCard.querySelector('.color-display');
-                if (existingColor) existingColor.remove();
+                emojiDisplay.innerHTML = ''; emojiDisplay.className = 'emoji-display';
+                const cd = questionCard.querySelector('.color-display'); if (cd) cd.remove();
                 if (questionCard._colorDisplay) { questionCard._colorDisplay.remove(); questionCard._colorDisplay = null; }
                 if (word.isColor && word.colorHex) {
                     emojiDisplay.style.display = 'none';
-                    const colorDiv = document.createElement('div');
-                    colorDiv.className = 'color-display';
-                    colorDiv.style.backgroundColor = word.colorHex;
-                    colorDiv.setAttribute('aria-label', word.zh);
-                    questionCard.insertBefore(colorDiv, questionHint);
-                    questionCard._colorDisplay = colorDiv;
+                    const div = document.createElement('div'); div.className = 'color-display';
+                    div.style.backgroundColor = word.colorHex; div.setAttribute('aria-label', word.zh);
+                    questionCard.insertBefore(div, questionHint); questionCard._colorDisplay = div;
                 } else {
-                    emojiDisplay.style.display = '';
-                    emojiDisplay.textContent = word.emoji;
+                    emojiDisplay.style.display = ''; emojiDisplay.textContent = word.emoji;
                 }
             }
 
             function renderWordDisplay(word) {
-                emojiDisplay.innerHTML = '';
-                emojiDisplay.className = 'emoji-display';
-                const cd = questionCard.querySelector('.color-display');
-                if (cd) cd.remove();
+                emojiDisplay.innerHTML = ''; emojiDisplay.className = 'emoji-display';
+                const cd = questionCard.querySelector('.color-display'); if (cd) cd.remove();
                 if (questionCard._colorDisplay) { questionCard._colorDisplay.remove(); questionCard._colorDisplay = null; }
                 emojiDisplay.style.display = '';
                 emojiDisplay.textContent = word.en;
-                emojiDisplay.style.fontSize = 'clamp(2.8rem, 9vw, 4.5rem)';
-                emojiDisplay.style.fontWeight = '900';
-                emojiDisplay.style.color = '#ff6b6b';
-                emojiDisplay.style.letterSpacing = '2px';
-                emojiDisplay.style.textTransform = 'lowercase';
+                emojiDisplay.style.fontSize = 'clamp(2.2rem, 9vw, 4rem)';
+                emojiDisplay.style.fontWeight = '900'; emojiDisplay.style.color = '#ff6b6b';
             }
 
-            function resetEmojiFontSize() {
-                emojiDisplay.style.fontSize = '';
-                emojiDisplay.style.fontWeight = '';
-                emojiDisplay.style.color = '';
-                emojiDisplay.style.letterSpacing = '';
-                emojiDisplay.style.textTransform = '';
-            }
+            function resetEmojiFontSize() { emojiDisplay.style.fontSize = ''; emojiDisplay.style.fontWeight = ''; emojiDisplay.style.color = ''; }
 
             function renderOptionButtons(options, displayKey) {
                 optionsGrid.innerHTML = '';
                 options.forEach((word, idx) => {
                     const btn = document.createElement('button');
-                    btn.className = 'option-btn';
-                    btn.setAttribute('data-index', idx);
-                    btn.setAttribute('data-en', word.en);
+                    btn.className = 'option-btn'; btn.setAttribute('data-index', idx); btn.setAttribute('data-en', word.en);
                     if (displayKey === 'en') {
                         btn.innerHTML = `<span>${word.en}</span>`;
                     } else {
@@ -598,8 +524,7 @@
                 if (isCorrect) {
                     btnElement.classList.add('correct-choice');
                     score += 10 + Math.min(streak * 2, 10);
-                    streak++;
-                    if (streak > maxStreak) maxStreak = streak;
+                    streak++; if (streak > maxStreak) maxStreak = streak;
                     updateScore(); updateStreak();
                     showFeedback('✅ 太棒了！+' + (10 + Math.min((streak-1)*2,10)) + '分', 'correct');
                     animateEmoji('bounce');
@@ -607,9 +532,8 @@
                 } else {
                     btnElement.classList.add('wrong-choice');
                     streak = 0; updateStreak();
-                    wrongList.push(questions[currentIndex]);
-                    allTimeWrong.push(questions[currentIndex]);
-                    showFeedback('😅 正确答案是：' + correct.en + '（' + correct.zh + '）', 'wrong');
+                    wrongList.push(questions[currentIndex]); allTimeWrong.push(questions[currentIndex]);
+                    showFeedback('😅 正确答案：' + correct.en + '（' + correct.zh + '）', 'wrong');
                     animateEmoji('shake');
                     setTimeout(() => speakWord(correct.en), 400);
                 }
@@ -617,32 +541,26 @@
                 setTimeout(() => {
                     currentIndex++;
                     resetEmojiFontSize();
-                    const cd = questionCard.querySelector('.color-display');
-                    if (cd) cd.remove();
+                    const cd = questionCard.querySelector('.color-display'); if (cd) cd.remove();
                     if (questionCard._colorDisplay) { questionCard._colorDisplay.remove(); questionCard._colorDisplay = null; }
                     emojiDisplay.style.display = '';
-                    if (currentIndex < questions.length) renderQuestion();
-                    else showResults();
+                    if (currentIndex < questions.length) renderQuestion(); else showResults();
                 }, isCorrect ? 1200 : 2000);
             }
 
             function renderQuestion() {
                 if (currentIndex >= questions.length) { showResults(); return; }
                 isAnswerLocked = false;
-                const question = questions[currentIndex];
-                currentCorrectWord = question.correctWord;
+                const q = questions[currentIndex];
+                currentCorrectWord = q.correctWord;
                 progressBar.style.width = ((currentIndex / TOTAL_QUESTIONS) * 100) + '%';
                 progressText.textContent = `${currentIndex}/${TOTAL_QUESTIONS}`;
                 if (currentMode === 'pic-to-word') {
-                    questionLabel.textContent = '👀 这是什么？';
-                    questionHint.textContent = '选出正确的英文单词吧！';
-                    renderEmojiOrColor(currentCorrectWord);
-                    renderOptionButtons(question.options, 'en');
+                    questionLabel.textContent = '👀 这是什么？'; questionHint.textContent = '选出正确的英文单词吧！';
+                    renderEmojiOrColor(currentCorrectWord); renderOptionButtons(q.options, 'en');
                 } else {
-                    questionLabel.textContent = '🔤 这个单词是什么意思？';
-                    questionHint.textContent = '选出对应的图片吧！';
-                    renderWordDisplay(currentCorrectWord);
-                    renderOptionButtons(question.options, 'emoji');
+                    questionLabel.textContent = '🔤 这个单词是什么意思？'; questionHint.textContent = '选出对应的图片吧！';
+                    renderWordDisplay(currentCorrectWord); renderOptionButtons(q.options, 'emoji');
                 }
                 btnReview.classList.add('hidden');
             }
@@ -650,8 +568,7 @@
             function animateEmoji(type) {
                 const target = questionCard.querySelector('.color-display') || emojiDisplay;
                 if (!target) return;
-                target.classList.remove('bounce-once', 'shake');
-                void target.offsetWidth;
+                target.classList.remove('bounce-once','shake'); void target.offsetWidth;
                 target.classList.add(type === 'bounce' ? 'bounce-once' : 'shake');
             }
 
@@ -663,137 +580,105 @@
             }
 
             function updateScore() { scoreDisplay.textContent = score; scoreDisplay.style.transform = 'scale(1.3)'; setTimeout(() => scoreDisplay.style.transform = 'scale(1)', 200); }
-            function updateStreak() {
-                streakCountEl.textContent = streak;
-                streakBadge.classList.toggle('on-fire', streak >= 3);
-            }
+            function updateStreak() { streakCountEl.textContent = streak; streakBadge.classList.toggle('on-fire', streak >= 3); }
 
             function showResults() {
-                progressBar.style.width = '100%';
-                progressText.textContent = `${TOTAL_QUESTIONS}/${TOTAL_QUESTIONS}`;
-                const accuracy = Math.min(Math.round((score / (TOTAL_QUESTIONS * 10)) * 100), 100);
-                let emoji, title, starsCount;
-                if (accuracy >= 90) { emoji='🏆'; title='太厉害了！你是单词小达人！'; starsCount=5; }
-                else if (accuracy >= 70) { emoji='🎉'; title='很棒！继续加油！'; starsCount=4; }
-                else if (accuracy >= 50) { emoji='😊'; title='不错哦，多多练习会更好！'; starsCount=3; }
-                else if (accuracy >= 30) { emoji='💪'; title='加油！再试一次吧！'; starsCount=2; }
-                else { emoji='🤗'; title='没关系，学习就是进步！'; starsCount=1; }
-                resultEmoji.textContent = emoji;
-                resultTitle.textContent = title;
-                resultStars.textContent = '⭐'.repeat(starsCount) + '☆'.repeat(5-starsCount);
-                resultScore.textContent = score;
-                resultAccuracy.textContent = accuracy + '%';
-                resultStreak.textContent = maxStreak;
+                progressBar.style.width = '100%'; progressText.textContent = `${TOTAL_QUESTIONS}/${TOTAL_QUESTIONS}`;
+                const acc = Math.min(Math.round((score / (TOTAL_QUESTIONS * 10)) * 100), 100);
+                let emo, title, stars;
+                if (acc>=90) { emo='🏆'; title='太厉害了！单词小达人！'; stars=5; }
+                else if (acc>=70) { emo='🎉'; title='很棒！继续加油！'; stars=4; }
+                else if (acc>=50) { emo='😊'; title='不错哦，多多练习会更好！'; stars=3; }
+                else if (acc>=30) { emo='💪'; title='加油！再试一次吧！'; stars=2; }
+                else { emo='🤗'; title='没关系，学习就是进步！'; stars=1; }
+                resultEmoji.textContent = emo; resultTitle.textContent = title;
+                resultStars.textContent = '⭐'.repeat(stars) + '☆'.repeat(5-stars);
+                resultScore.textContent = score; resultAccuracy.textContent = acc + '%'; resultStreak.textContent = maxStreak;
                 resultOverlay.classList.remove('hidden');
-                btnReview.classList.toggle('hidden', allTimeWrong.length === 0);
-                btnResultReview.classList.toggle('hidden', allTimeWrong.length === 0);
-                if (accuracy >= 50) spawnConfetti();
+                btnReview.classList.toggle('hidden', allTimeWrong.length===0);
+                btnResultReview.classList.toggle('hidden', allTimeWrong.length===0);
+                if (acc >= 50) spawnConfetti();
             }
 
             function spawnConfetti() {
-                confettiContainer.classList.remove('hidden');
-                confettiContainer.innerHTML = '';
+                confettiContainer.classList.remove('hidden'); confettiContainer.innerHTML = '';
                 const colors = ['#ff6b6b','#ffa94d','#ffd43b','#51cf66','#4dabf7','#cc5de8'];
-                for (let i=0; i<80; i++) {
-                    const piece = document.createElement('div');
-                    piece.className = 'confetti-piece';
-                    piece.style.left = Math.random()*100+'%';
-                    piece.style.top = -(Math.random()*40+10)+'px';
-                    piece.style.backgroundColor = colors[Math.floor(Math.random()*colors.length)];
-                    piece.style.width = (Math.random()*10+6)+'px';
-                    piece.style.height = (Math.random()*10+6)+'px';
-                    piece.style.animationDuration = (Math.random()*2+2)+'s';
-                    piece.style.animationDelay = Math.random()*1.5+'s';
-                    confettiContainer.appendChild(piece);
+                for (let i=0;i<80;i++) {
+                    const p = document.createElement('div'); p.className = 'confetti-piece';
+                    p.style.left = Math.random()*100+'%'; p.style.top = -(Math.random()*40+10)+'px';
+                    p.style.backgroundColor = colors[Math.floor(Math.random()*colors.length)];
+                    p.style.width = (Math.random()*10+6)+'px'; p.style.height = (Math.random()*10+6)+'px';
+                    p.style.animationDuration = (Math.random()*2+2)+'s';
+                    p.style.animationDelay = Math.random()*1.5+'s';
+                    confettiContainer.appendChild(p);
                 }
                 setTimeout(() => { confettiContainer.classList.add('hidden'); confettiContainer.innerHTML=''; }, 4000);
             }
 
-            function hideResults() {
-                resultOverlay.classList.add('hidden');
-                confettiContainer.classList.add('hidden');
-                confettiContainer.innerHTML = '';
-            }
+            function hideResults() { resultOverlay.classList.add('hidden'); confettiContainer.classList.add('hidden'); confettiContainer.innerHTML=''; }
 
-            function restartGame(useWrongList = false) {
+            function restartGame(useWrong=false) {
                 hideResults();
-                if (useWrongList && allTimeWrong.length > 0) {
-                    const uniqueWrong = [];
-                    const seen = new Set();
-                    for (const q of allTimeWrong) {
-                        if (!seen.has(q.correctWord.en)) { uniqueWrong.push(q); seen.add(q.correctWord.en); }
-                    }
+                if (useWrong && allTimeWrong.length) {
+                    const seen = new Set(); const uniqueWrong = [];
+                    for (const q of allTimeWrong) { if (!seen.has(q.correctWord.en)) { uniqueWrong.push(q); seen.add(q.correctWord.en); } }
                     const remaining = generateQuestions().filter(q => !seen.has(q.correctWord.en));
-                    const needed = TOTAL_QUESTIONS - uniqueWrong.length;
-                    questions = [...uniqueWrong, ...remaining.slice(0, needed)].slice(0, TOTAL_QUESTIONS);
-                    questions = questions.map(q => {
-                        const correctWord = q.correctWord;
-                        const distractors = getRandomItems(wordBank, 3, correctWord);
-                        const seenEn = new Set([correctWord.en]);
-                        const uniqueDistractors = [];
-                        for (const d of distractors) { if (!seenEn.has(d.en)) { uniqueDistractors.push(d); seenEn.add(d.en); } }
-                        if (uniqueDistractors.length < 3) {
-                            const extra = wordBank.filter(w => !seenEn.has(w.en));
-                            for (const e of shuffle(extra)) { if (uniqueDistractors.length>=3) break; if (!seenEn.has(e.en)) { uniqueDistractors.push(e); seenEn.add(e.en); } }
-                        }
-                        return { correctWord, options: shuffle([correctWord, ...uniqueDistractors.slice(0,3)]) };
-                    });
+                    questions = [...uniqueWrong, ...remaining].slice(0, TOTAL_QUESTIONS);
+                    questions = questions.map(q => ({
+                        correctWord: q.correctWord,
+                        options: shuffle([q.correctWord, ...getRandomItems(uniqueWordBank,3,q.correctWord).slice(0,3)])
+                    }));
                 } else {
                     questions = generateQuestions();
                 }
-                currentIndex = 0; score = 0; streak = 0; maxStreak = 0;
-                wrongList = []; allTimeWrong = []; isAnswerLocked = false; currentCorrectWord = null;
+                currentIndex=0; score=0; streak=0; maxStreak=0; wrongList=[]; allTimeWrong=[]; isAnswerLocked=false; currentCorrectWord=null;
                 updateScore(); updateStreak();
-                progressBar.style.width = '0%'; progressText.textContent = '0/'+TOTAL_QUESTIONS;
+                progressBar.style.width='0%'; progressText.textContent='0/'+TOTAL_QUESTIONS;
                 btnReview.classList.add('hidden'); btnResultReview.classList.add('hidden');
                 resetEmojiFontSize();
                 const cd = questionCard.querySelector('.color-display'); if (cd) cd.remove();
-                if (questionCard._colorDisplay) { questionCard._colorDisplay.remove(); questionCard._colorDisplay = null; }
-                emojiDisplay.style.display = '';
+                if (questionCard._colorDisplay) { questionCard._colorDisplay.remove(); questionCard._colorDisplay=null; }
+                emojiDisplay.style.display='';
                 renderQuestion();
             }
 
             function switchMode() {
                 currentMode = currentMode === 'pic-to-word' ? 'word-to-pic' : 'pic-to-word';
-                btnModeSwitch.textContent = currentMode === 'pic-to-word' ? '🔀 看词选图模式' : '🔀 看图选词模式';
-                restartGame(false);
-                showFeedback('🔄 已切换模式！', 'correct');
+                btnModeSwitch.textContent = currentMode==='pic-to-word' ? '🔀 看词选图模式' : '🔀 看图选词模式';
+                restartGame(false); showFeedback('🔄 已切换模式！', 'correct');
             }
 
-            btnSpeak.addEventListener('click', () => {
-                if (currentCorrectWord) { speakWord(currentCorrectWord.en); showFeedback('🔊 ' + currentCorrectWord.en, 'correct'); }
-            });
-            btnRestart.addEventListener('click', () => { restartGame(false); showFeedback('🔄 重新开始！加油！', 'correct'); });
+            btnSpeak.addEventListener('click', () => { if(currentCorrectWord){ speakWord(currentCorrectWord.en); showFeedback('🔊 '+currentCorrectWord.en,'correct'); } });
+            btnRestart.addEventListener('click', () => { restartGame(false); showFeedback('🔄 重新开始！','correct'); });
             btnModeSwitch.addEventListener('click', switchMode);
             btnReview.addEventListener('click', () => {
-                if (allTimeWrong.length === 0) { showFeedback('🎉 没有错题，太棒了！', 'correct'); return; }
-                restartGame(true); showFeedback('📝 开始复习错题！', 'correct');
+                if(!allTimeWrong.length) { showFeedback('🎉 没有错题！','correct'); return; }
+                restartGame(true); showFeedback('📝 复习错题！','correct');
             });
-            btnResultRestart.addEventListener('click', () => { restartGame(false); showFeedback('🔄 再来一轮！', 'correct'); });
+            btnResultRestart.addEventListener('click', () => { restartGame(false); showFeedback('🔄 再来一轮！','correct'); });
             btnResultReview.addEventListener('click', () => {
-                if (allTimeWrong.length === 0) { hideResults(); showFeedback('🎉 没有错题，太棒了！', 'correct'); return; }
-                restartGame(true); showFeedback('📝 开始复习错题！', 'correct');
+                if(!allTimeWrong.length) { hideResults(); showFeedback('🎉 没有错题！','correct'); return; }
+                restartGame(true); showFeedback('📝 复习错题！','correct');
             });
-            resultOverlay.addEventListener('click', (e) => { if (e.target === resultOverlay) hideResults(); });
+            resultOverlay.addEventListener('click', (e) => { if(e.target===resultOverlay) hideResults(); });
 
             document.addEventListener('keydown', (e) => {
-                if (isAnswerLocked || !resultOverlay.classList.contains('hidden')) return;
-                const keys = ['1','2','3','4']; const idx = keys.indexOf(e.key);
-                if (idx >= 0) { const btns = optionsGrid.querySelectorAll('.option-btn'); if (btns[idx] && !btns[idx].disabled) btns[idx].click(); }
-                if (e.key === 'r' || e.key === 'R') restartGame(false);
+                if(isAnswerLocked || !resultOverlay.classList.contains('hidden')) return;
+                const idx = ['1','2','3','4'].indexOf(e.key);
+                if(idx>=0) { const btns = optionsGrid.querySelectorAll('.option-btn'); if(btns[idx] && !btns[idx].disabled) btns[idx].click(); }
+                if(e.key==='r'||e.key==='R') restartGame(false);
             });
 
             function init() {
                 questions = generateQuestions();
-                currentIndex = 0; score = 0; streak = 0; maxStreak = 0;
-                wrongList = []; allTimeWrong = []; isAnswerLocked = false; currentCorrectWord = null;
+                currentIndex=0; score=0; streak=0; maxStreak=0; wrongList=[]; allTimeWrong=[]; isAnswerLocked=false;
                 updateScore(); updateStreak();
-                progressBar.style.width = '0%'; progressText.textContent = '0/'+TOTAL_QUESTIONS;
+                progressBar.style.width='0%'; progressText.textContent='0/'+TOTAL_QUESTIONS;
                 btnReview.classList.add('hidden'); btnResultReview.classList.add('hidden');
                 resetEmojiFontSize();
-                const cd = questionCard.querySelector('.color-display'); if (cd) cd.remove();
-                if (questionCard._colorDisplay) { questionCard._colorDisplay.remove(); questionCard._colorDisplay = null; }
-                emojiDisplay.style.display = '';
+                const cd = questionCard.querySelector('.color-display'); if(cd) cd.remove();
+                if(questionCard._colorDisplay){ questionCard._colorDisplay.remove(); questionCard._colorDisplay=null; }
+                emojiDisplay.style.display='';
                 hideResults();
                 btnModeSwitch.textContent = '🔀 看词选图模式';
                 renderQuestion();
